@@ -21,7 +21,7 @@
   const content = document.querySelector('#public-content');
   const refresh = document.querySelector('#public-refresh');
   const FAILED = '자료를 불러오지 못했습니다. 새로 고침을 눌러 다시 확인합니다.';
-  const accounts = ['본진', 'PS개발', 'FC개발', 'Asher2027', 'CLD5', 'CLD7', 'Codex'];
+  const accounts = ['본진', 'PS개발', 'FC개발', 'Asher2027', 'CLD5', 'CLD7', 'CLD8', 'Codex'];
   const object = value => value && typeof value === 'object' && !Array.isArray(value);
   const rows = (value, cap) => Array.isArray(value) ? value.slice(0, cap) : [];
   const clean = (value, cap = 240) => typeof value === 'string' ? value.replace(/[\u0000-\u001f\u007f]/g, ' ').slice(0, cap) : '';
